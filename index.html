@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Puffy Ponies — a collectible world of soft, colorful pony characters." />
+  <title>Puffy Ponies | Collect the Cute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">Meet the Puffy Ponies — 12 adorable characters to collect ✦</div>
+
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="Puffy Ponies home">
+      <span class="brand-mark">PP</span>
+      <span>Puffy Ponies</span>
+    </a>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#collect">Collector</a>
+    </nav>
+    <a class="nav-button" href="#collection">Explore Ponies <span>→</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✦</span> THE PUFFY PONIES COLLECTION</div>
+        <h1>Big personalities.<br><em>Super squishy.</em></h1>
+        <p>Meet a colorful crew of 12 collectible ponies, each with their own look, mood, and little bit of magic.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#collection">Meet the collection <span>→</span></a>
+          <a class="text-button" href="#about">Why Puffy Ponies?</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>ponies to collect</span></div>
+          <div><strong>∞</strong><span>ways to play</span></div>
+          <div><strong>100%</strong><span>puffy energy</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of Puffy Ponies">
+        <div class="sun"></div>
+        <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+        <div class="pony-scene">
+          <div class="pony p1"><span class="ear e1"></span><span class="ear e2"></span><span class="mane"></span><span class="eye"></span><span class="muzzle"></span></div>
+          <div class="pony p2"><span class="ear e1"></span><span class="ear e2"></span><span class="mane"></span><span class="eye"></span><span class="muzzle"></span></div>
+          <div class="pony p3"><span class="ear e1"></span><span class="ear e2"></span><span class="mane"></span><span class="eye"></span><span class="muzzle"></span></div>
+        </div>
+        <div class="ground"></div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Puffy Ponies tagline">
+      <div>SOFT ✦ SWEET ✦ SQUISHY ✦ COLLECTIBLE ✦ SOFT ✦ SWEET ✦ SQUISHY ✦ COLLECTIBLE ✦</div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THE COLLECTION</div>
+          <h2>Meet the whole herd.</h2>
+        </div>
+        <p>Tap a pony to learn a little more about their personality.</p>
+      </div>
+      <div class="pony-grid" id="ponyGrid"></div>
+    </section>
+
+    <section class="story section" id="about">
+      <div class="story-card">
+        <div class="story-art">
+          <div class="mini-pony"><span class="ear"></span><span class="mane"></span><span class="eye"></span></div>
+          <span class="floating-heart">♥</span>
+          <span class="floating-star">✦</span>
+        </div>
+        <div class="story-copy">
+          <div class="eyebrow">WHY PUFFY PONIES?</div>
+          <h2>Made for collecting.<br>Designed for smiles.</h2>
+          <p>Puffy Ponies are all about the joy of discovering a character that feels like yours. Every pony has a distinct style and personality, so building your herd feels personal from the very first one.</p>
+          <div class="feature-list">
+            <div><span>01</span><b>12 unique characters</b><small>A colorful crew with no two personalities alike.</small></div>
+            <div><span>02</span><b>Display-worthy designs</b><small>Made to look just as good on a shelf as in your hand.</small></div>
+            <div><span>03</span><b>Collect your favorites</b><small>Start with one, then build your own little herd.</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collector section" id="collect">
+      <div class="collector-copy">
+        <div class="eyebrow">YOUR COLLECTION</div>
+        <h2>Build your herd.</h2>
+        <p>Keep track of the Puffy Ponies you've collected. Your progress is saved in this browser.</p>
+        <div class="progress-wrap">
+          <div class="progress-label"><span id="progressText">0 of 12 collected</span><b id="progressPercent">0%</b></div>
+          <div class="progress"><span id="progressBar"></span></div>
+        </div>
+        <button class="outline-button" id="resetCollection">Reset collection</button>
+      </div>
+      <div class="collector-card">
+        <div class="collector-header"><span>MY PUFFY PONIES</span><span id="miniCount">0 / 12</span></div>
+        <div class="mini-grid" id="miniGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">PP</span><div><strong>Puffy Ponies</strong><small>Collect the cute.</small></div></div>
+    <div class="footer-links"><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#collect">Collector</a></div>
+    <span class="copyright">© 2026 Puffy Ponies</span>
+  </footer>
+
+  <div class="modal" id="ponyModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-pony" id="modalPony"></div>
+      <div class="modal-info">
+        <div class="eyebrow" id="modalRarity">PUFFY PONY</div>
+        <h3 id="modalName">Pony</h3>
+        <p id="modalBio"></p>
+        <button class="primary-button" id="collectButton">Add to my collection <span>＋</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
